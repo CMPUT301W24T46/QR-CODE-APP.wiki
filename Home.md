@@ -13,4 +13,4 @@
 
 # Project Milestones
 ### Part 2 Deliverables
-* [CRC Cards](CRC Cards)
+* [CRC Cards](CRC-Cards)
