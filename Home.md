@@ -1,1 +1,1 @@
-Welcome to the QR-CODE-APP wiki!
+# Welcome to the QR-CODE-APP wiki!
