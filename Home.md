@@ -13,4 +13,5 @@
 
 # Project Milestones
 ### Part 2 Deliverables
+* [Product Backlog](Product-Backlog)
 * [CRC Cards](CRC-Cards)
