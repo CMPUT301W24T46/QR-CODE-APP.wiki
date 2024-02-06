@@ -9,6 +9,13 @@
 | View frequency and locations of attendee check-ins | |
 | Monitor real-time data on attendance | |
 
+### QRCode
+
+### Event
+
+### EventDB
+
+### EventDBConnector
 
 
 
