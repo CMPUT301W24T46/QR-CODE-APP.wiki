@@ -3,12 +3,14 @@
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Create and organize events | |
-| Generate unique QR codes for each event | |
-| Reuse previously generated QR codes for new events | |
-| Share QR code image with other applications | |
-| View list of attendees | |
+| Generation, recycle, and sharing of QR code | |
 | Send notifications to attendees | |
-| Monitor 
+| View list of attendees check-ins | |
+| View frequency and locations of attendee check-ins | |
+| Monitor real-time data on attendance | |
+
+
+
 
 
 
