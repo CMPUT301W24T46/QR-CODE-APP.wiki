@@ -3,7 +3,7 @@
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Create and organize events | |
-| Generation and recycle QR codes| |
+| Generate, reuse, and share QR codes| |
 | Send notifications to attendees | |
 | View list of attendees check-ins | |
 | View frequency and locations of attendee check-ins | |
