@@ -2,7 +2,7 @@
 [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=7590575)
 
 # Members
-| Name | CCID |https://github.com/CMPUT301W24T46/QR-CODE-APP/wiki/_new
+| Name | CCID |
 |-----------------|-----------------|
 |      |      |
 |      |      |
