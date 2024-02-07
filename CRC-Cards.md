@@ -38,9 +38,7 @@
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Responsible for the infrastructure that the event runs on | Organizers |
-| Browse/Remove images | Event |
-| Browse/Remove profiles |  |
-| Browse/Remove events |  |
+| Browse/Remove images, profiles, events | Event |
 
 
 
