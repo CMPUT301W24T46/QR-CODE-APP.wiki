@@ -5,7 +5,7 @@
 | Maintains a collection of events | Event |
 | Creates and organizes events | Attendee |
 | Generate, reuse, and share QR codes| QRCode |
-| Send notifications to attendees | |
+| Send notifications to attendees | Administrator |
 | View list of attendees| |
 | View frequency and locations of attendee check-ins | |
 | Monitor real-time data on attendance |  |
@@ -21,9 +21,13 @@
 
 # Attendee
 
-
-
-
+###Attendee
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+|Use the provided QRcode to check into the event | Organizers |
+|Customize individual profile information | QRcode |
+| Receive event updates from the organizers | Event |
+| View event details and announcements within the app |  |
 
 
 # Administrator
