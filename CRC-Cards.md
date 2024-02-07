@@ -13,6 +13,9 @@
 ### UserDB
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
+| Manages storage and retrieval of user data | |
+| Assigns and manages user roles | |
+
 
 ### UserDBConnector
 
