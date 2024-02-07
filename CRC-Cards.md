@@ -30,6 +30,8 @@
 | View event details and announcements within the app |  |
 
 
+
+
 # Administrator
 
 
