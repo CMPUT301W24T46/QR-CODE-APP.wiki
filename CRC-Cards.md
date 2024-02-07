@@ -33,7 +33,7 @@
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Stores name, data, location, and organizer of event | |
-| Holds a QR code associated with the event | |
+| Holds a QR code associated with the event | QRCode |
 | Maintains list of attendees who has checked-in | | 
 
 
@@ -49,4 +49,4 @@
 ### EventDBConnector
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-| Connects to FireStore Database | |
+| Connects to FireStore Database | EventDB |
