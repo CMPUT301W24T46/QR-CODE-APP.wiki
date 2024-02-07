@@ -92,6 +92,10 @@
 | The image passkey that the attendee holds to enter the event | Attendee |
 | Interacts with the Zebra crossing or Google QRcode scanning libraries | Organizer |
 
+### AngryBird
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Turns red when drunk | |
 
 # Map
 ### Map
