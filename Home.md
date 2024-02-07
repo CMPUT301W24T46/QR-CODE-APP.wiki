@@ -15,3 +15,4 @@
 ### Part 2 Deliverables
 * [Product Backlog](Product-Backlog)
 * [CRC Cards](CRC-Cards)
+* [User Interface Mockups](User Interface Mockups)
