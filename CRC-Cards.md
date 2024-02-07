@@ -10,6 +10,11 @@
 | View frequency and locations of attendee check-ins | |
 | Monitor real-time data on attendance |  |
 
+### UserDB
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+
+### UserDBConnector
 
 # Attendee
 
@@ -37,8 +42,8 @@
 ### EventDB
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-| Supplies real-time data on attendance | Event |
-| Create new event | |
+| Read events from database | Event |
+| Create new event  | |
 | Update events | |
 | Delete events | |
 
