@@ -29,17 +29,17 @@
 ### Event
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-| Stores name, data, location, and organizer of event | |
-| Holds a QR code associated with the event | QRCode |
+| Stores name, data, location, and organizer of event | QRCode |
+| Holds a QR code associated with the event | |
 | Maintains list of attendees who has checked-in | | 
 
 
 ### EventDB
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-| Supplies real-time data on attendance | |
+| Supplies real-time data on attendance | Event |
 | Create new event | |
-| Update events | Event |
+| Update events | |
 | Delete events | |
 
 
