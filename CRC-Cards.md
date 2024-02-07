@@ -2,13 +2,13 @@
 ### Organizer
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-| Maintains a collection of events | |
-| Creates and organizes events | Event |
+| Maintains a collection of events | Event |
+| Creates and organizes events | Attendee |
 | Generate, reuse, and share QR codes| QRCode |
 | Send notifications to attendees | |
 | View list of attendees| |
 | View frequency and locations of attendee check-ins | |
-| Monitor real-time data on attendance | EventDB |
+| Monitor real-time data on attendance |  |
 
 
 # Attendee
