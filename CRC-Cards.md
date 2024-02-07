@@ -37,15 +37,18 @@
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Manages storage and retrieval of user data | Organizer |
-| Assigns and manages user roles (Organizer, Attendee, Admin) | |
-| Allow Administrator to assign and manage user roles |  |
-| Allow Organizers to view the database |  |
+| Assigns and manages user roles (Organizer, Attendee, Admin) | Attendee |
+| Allow Administrator to assign and manage user roles | Administrator |
+| Allow Organizers to view the database | UserDBConnector |
 | Manages profile picture uploads and deterministically generated profile images | |
 
 
 
 
 ### UserDBConnector
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Connects to FireStore Database | UserDB |
 
 
 
