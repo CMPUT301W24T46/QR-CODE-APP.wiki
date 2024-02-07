@@ -10,6 +10,9 @@
 | View frequency and locations of attendee check-ins | |
 | Monitor real-time data on attendance |  |
 
+### OrganizerActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
 
 
 # Attendee
@@ -22,8 +25,9 @@
 | Receive event updates from the organizers | Event |
 | View event details and announcements within the app |  |
 
-
-
+### AttendeeActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
 
 # Administrator
 
@@ -33,6 +37,9 @@
 | Responsible for the infrastructure that the event runs on | Organizers |
 | Browse/Remove images, profiles, events | Event |
 
+### AdministratorAcitivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
 
 # User
 
@@ -66,8 +73,9 @@
 | Maintains list of attendees who has checked-in | Administrator |
 |  | Attendee |
 
- 
-
+### EventActivity 
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
 
 ### EventDB
 | Responsibilities | Collaborators |
@@ -92,6 +100,10 @@
 | The image passkey that the attendee holds to enter the event | Attendee |
 | Interacts with the Zebra crossing or Google QRcode scanning libraries | Organizer |
 
+### QRCheckInAppActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+
 ### QRCodeDB
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
@@ -107,6 +119,7 @@
 
 
 # Map
+
 ### Map
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
@@ -114,3 +127,7 @@
 | Converts geolocation data into markers on the map| Attendee |
 | Verify presence of attendees using geolocation | Event |
 | Integrate with external mapping and geolocation APIs or services | QRCheckInApp |
+
+### MapActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
