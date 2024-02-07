@@ -2,16 +2,13 @@
 ### Organizer
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-| Create and organize events | Event |
+| Maintains a collection of events | |
+| Creates and organizes events | Event |
 | Generate, reuse, and share QR codes| QRCode |
 | Send notifications to attendees | |
 | View list of attendees| |
 | View frequency and locations of attendee check-ins | |
 | Monitor real-time data on attendance | EventDB |
-
-### QRCode
-
-
 
 
 # Attendee
@@ -50,3 +47,6 @@
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Connects to FireStore Database | EventDB |
+
+
+# QRCode
