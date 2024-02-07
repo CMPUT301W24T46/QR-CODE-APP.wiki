@@ -74,5 +74,5 @@
 ### QRcode
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-| The passkey that the attendee holds to enter the event | Attendee |
+| The image passkey that the attendee holds to enter the event | Attendee |
 | Interacts with the Zebra crossing or Google QRcode scanning libraries | Organizer |
