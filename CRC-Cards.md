@@ -4,7 +4,7 @@
 -------------------------------------------------------|--------------------|
 | Maintains a collection of events | Event |
 | Creates and organizes events | Attendee |
-| Generate, reuse, and share QR codes| QRCode |
+| Generate, reuse, and share QR codes| QRCheckInApp |
 | Send notifications to attendees | Administrator |
 | View list of attendees| |
 | View frequency and locations of attendee check-ins | |
@@ -14,18 +14,18 @@
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Manages storage and retrieval of user data |  |
-| Assigns and manages user roles | |
+| Assigns and manages user roles |  |
 
 
 ### UserDBConnector
 
 # Attendee
 
-###Attendee
+### Attendee
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-|Use the provided QRcode to check into the event | Organizers |
-|Customize individual profile information | QRcode |
+| Use the provided QRcode to check into the event | Organizers |
+| Customize individual profile information | QRCheckInApp |
 | Receive event updates from the organizers | Event |
 | View event details and announcements within the app |  |
 
@@ -34,7 +34,13 @@
 
 # Administrator
 
-
+### Administrator
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Responsible for the infrastructure that the event runs on | Organizers |
+| Browse/Remove images | Event |
+| Browse/Remove profiles |  |
+| Browse/Remove events |  |
 
 
 
@@ -43,9 +49,11 @@
 ### Event
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-| Stores name, data, location, and organizer of event | QRCode |
-| Holds a QR code associated with the event | |
-| Maintains list of attendees who has checked-in | | 
+| Stores name, data, location, and organizer of event | QRCheckInApp |
+| Holds a QR code associated with the event | Organizers |
+| Maintains list of attendees who has checked-in | Administrator |
+
+ 
 
 
 ### EventDB
@@ -63,4 +71,10 @@
 | Connects to FireStore Database | EventDB |
 
 
-# QRCode
+# QRCheckInApp
+
+###QRcode
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| The passkey that the attendee holds to enter the event | Attendee |
+| Interacts with the Zebra crossing or Google QRcode scanning libraries | Organizer |
