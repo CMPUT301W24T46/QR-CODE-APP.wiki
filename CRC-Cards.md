@@ -13,7 +13,7 @@
 ### UserDB
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-| Manages storage and retrieval of user data | Attendee|
+| Manages storage and retrieval of user data | Attendee |
 | Assigns and manages user roles | |
 
 
