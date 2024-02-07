@@ -33,6 +33,8 @@
 | Responsible for the infrastructure that the event runs on | Organizers |
 | Browse/Remove images, profiles, events | Event |
 
+# UserDB
+
 ### UserDB
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
@@ -46,6 +48,9 @@
 
 
 ### UserDBConnector
+
+
+
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Connects to FireStore Database | UserDB |
