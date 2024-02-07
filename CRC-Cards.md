@@ -11,6 +11,24 @@
 
 ### QRCode
 
+
+
+
+# Attendee
+
+
+
+
+
+
+# Administrator
+
+
+
+
+
+# Event
+
 ### Event
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
@@ -29,17 +47,3 @@
 
 
 ### EventDBConnector
-
-
-
-
-
-
-# Attendee
-
-
-
-
-
-
-# Administrator
