@@ -20,8 +20,10 @@
 
 
 ### EventDB
-| Supplies real-time data on attendance | |
+| Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
+| Supplies real-time data on attendance | |
+
 | Create new event | |
 | Update events | Event |
 | Delete events | |
