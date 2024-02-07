@@ -4,11 +4,11 @@
 # Members
 | Name | CCID |
 |-----------------|-----------------|
-|      |      |
-|      |      |
-|      |      |
-|      |      |
-|      |      |
+| Yenosibina Makanjuola    | yenosibi     |
+| Jerry Yu     |  jiache23    |
+| Rongcan Chen    | rongcan     |
+| Tony Hu    | qixin1     |
+| David Wang    | jialin20     |
 
 
 # Project Milestones
