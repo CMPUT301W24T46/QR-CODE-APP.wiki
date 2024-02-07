@@ -96,7 +96,15 @@
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Keeps track of used and unused QRCode | Organizer |
-|  |  |
+| Create/Modify/Delete QRCodes |  |
+
+
+### QRCodeDBConnector
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Connects to FireStore Database | QRCodeDB |
+
+
 
 # Map
 ### Map
