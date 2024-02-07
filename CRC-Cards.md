@@ -73,7 +73,7 @@
 
 # QRCheckInApp
 
-###QRcode
+### QRcode
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | The passkey that the attendee holds to enter the event | Attendee |
