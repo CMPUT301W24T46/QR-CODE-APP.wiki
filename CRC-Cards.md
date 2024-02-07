@@ -100,4 +100,4 @@
 | Display a map showing attendee check-in locations | Organizer |
 | Converts geolocation data into markers on the map| Attendee |
 | Verify presence of attendees using geolocation | Event |
-| Integrate with external mapping and geolocation APIs or services | |
+| Integrate with external mapping and geolocation APIs or services | QRCheckInApp |
