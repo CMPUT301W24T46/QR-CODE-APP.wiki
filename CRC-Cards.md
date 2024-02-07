@@ -37,6 +37,7 @@
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Manages storage and retrieval of user data | Organizer |
+| Assigns and manages user roles (Organizer, Attendee, Admin) | |
 | Allow Administrator to assign and manage user roles |  |
 | Allow Organizers to view the database |  |
 
