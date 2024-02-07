@@ -47,3 +47,6 @@
 
 
 ### EventDBConnector
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Connects to FireStore Database | |
