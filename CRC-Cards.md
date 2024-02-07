@@ -10,14 +10,7 @@
 | View frequency and locations of attendee check-ins | |
 | Monitor real-time data on attendance |  |
 
-### UserDB
-| Responsibilities | Collaborators |
--------------------------------------------------------|--------------------|
-| Manages storage and retrieval of user data |  |
-| Assigns and manages user roles |  |
 
-
-### UserDBConnector
 
 # Attendee
 
@@ -39,6 +32,20 @@
 -------------------------------------------------------|--------------------|
 | Responsible for the infrastructure that the event runs on | Organizers |
 | Browse/Remove images, profiles, events | Event |
+
+### UserDB
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Manages storage and retrieval of user data | Organizer |
+| Allow Administrator to assign and manage user roles |  |
+| Allow Organizers to view the database |  |
+
+
+
+
+### UserDBConnector
+
+
 
 
 
