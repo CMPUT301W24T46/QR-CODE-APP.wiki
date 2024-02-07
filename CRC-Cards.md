@@ -64,6 +64,7 @@
 | Stores name, data, location, and organizer of event | QRCheckInApp |
 | Holds a QR code associated with the event | Organizers |
 | Maintains list of attendees who has checked-in | Administrator |
+|  | Attendee |
 
  
 
