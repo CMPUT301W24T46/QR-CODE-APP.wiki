@@ -33,7 +33,8 @@
 | Responsible for the infrastructure that the event runs on | Organizers |
 | Browse/Remove images, profiles, events | Event |
 
-# UserDB
+
+# User
 
 ### UserDB
 | Responsibilities | Collaborators |
@@ -46,11 +47,7 @@
 
 
 
-
 ### UserDBConnector
-
-
-
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Connects to FireStore Database | UserDB |
@@ -93,3 +90,13 @@
 -------------------------------------------------------|--------------------|
 | The image passkey that the attendee holds to enter the event | Attendee |
 | Interacts with the Zebra crossing or Google QRcode scanning libraries | Organizer |
+
+
+# Map
+### Map
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Display a map showing attendee check-in locations | Organizer |
+| Converts geolocation data into markers on the map| Attendee |
+| Verify presence of attendees using geolocation | Event |
+| Integrate with external mapping and geolocation APIs or services | |
