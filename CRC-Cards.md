@@ -65,7 +65,7 @@
 
 # Event
 
-### EventActivity
+### EventInfoActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Displays a button for viewing a list of attendees for event. Redirects to AttendeeListActivity | Event |
@@ -103,7 +103,7 @@
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Read events from database | Event |
-| Create new event  | |
+| Create new event  | EventDBConnector |
 | Update events | |
 | Delete events | |
 
