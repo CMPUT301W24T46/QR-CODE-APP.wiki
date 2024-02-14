@@ -1,4 +1,13 @@
 # Organizer
+
+### OrganizerActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Displays a button for creating event. Redirects to CreateEventActivity | Organizer |
+| Displays a button for joining event. Redirects to BrowseEventActivity | CreateEventActivity |
+| Displays a button for viewing notifications. Redirects to UserNotificationActivity | BrowseEventActivity |
+| | UserNotificationActivity |
+
 ### Organizer
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
@@ -10,12 +19,17 @@
 | View frequency and locations of attendee check-ins | |
 | Monitor real-time data on attendance |  |
 
-### OrganizerActivity
-| Responsibilities | Collaborators |
--------------------------------------------------------|--------------------|
 
 
 # Attendee
+### AttendeeListActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Displays the list of attendees who has checked in to the event | Attendee |
+| Displays name and number of check-ins for each attendee | UserController |
+| Displays a notify attendees button that opens a fragment for editing the notification | |
+| Allows organizer to edit notification message | |
+| Sends notification to attendees once confirm button is clicked | |
 
 ### Attendee
 | Responsibilities | Collaborators |
@@ -30,7 +44,6 @@
 -------------------------------------------------------|--------------------|
 
 # Administrator
-
 ### Administrator
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
@@ -43,6 +56,14 @@
 
 # User
 
+### UserNofiticationsActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Displays a list of notifications  | UserDB |
+| Shows category, message,  date, and the associated images for each notification | UserController |
+| Allows organizers to view sent notifications | |
+| Allows all users to view notifications received | |
+
 ### UserDB
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
@@ -51,6 +72,7 @@
 | Allow Administrator to assign and manage user roles | Administrator |
 | Allow Organizers to view the database | UserDBConnector |
 | Manages profile picture uploads and deterministically generated profile images | |
+| Manages notification messages for each user | |
 
 
 
@@ -62,9 +84,7 @@
 
 
 
-
 # Event
-
 ### EventInfoActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
@@ -83,12 +103,20 @@
 | Redirects organizer to EventActivity once an event is selected | EventController |
 
 
+### BrowseEventActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Displays a list of all available public events in the database. Accessible to all users| Event |
+| Allows users to view the details of each event | EventActivity |
+| | EventController |
+
 ### CreateEventActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Takes input from organizer to create event with name and date| Event |
 | Gives organizer the option to add an image for an existing QR Code | Organizer |
 | Send event information to EventController on click on confirm button | EventController |
+| Redirects organizer to EventInfoActivity to view details of event | EventInfoActivity |
 
 ### Event
 | Responsibilities | Collaborators |
