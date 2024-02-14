@@ -25,9 +25,9 @@
 ### AttendeeListActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-| Displays the list of attendees who has checked in to the event | Attendee |
-| Displays name and number of check-ins for each attendee | UserController |
-| Displays a notify attendees button that opens a fragment for editing the notification | |
+| Displays the list of attendees who has checked in to the event | Organizer |
+| Displays name and number of check-ins for each attendee | Attendee |
+| Displays a notify attendees button that opens a fragment for editing the notification | UserController |
 | Allows organizer to edit notification message | |
 | Sends notification to attendees once confirm button is clicked | |
 
@@ -113,10 +113,18 @@
 ### CreateEventActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-| Takes input from organizer to create event with name and date| Event |
+| Takes input from organizer to create event with name, date, and description | Event |
 | Gives organizer the option to add an image for an existing QR Code | Organizer |
 | Send event information to EventController on click on confirm button | EventController |
 | Redirects organizer to EventInfoActivity to view details of event | EventInfoActivity |
+
+### UpdateEventActivity 
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Allows organizer to edit the name, date, and description of event | Organizer |
+| Allows organizer to upload image for the event poster | Event |
+| Redirects organizer to EventInfoActivity on click of confirm button | EventController |
+
 
 ### Event
 | Responsibilities | Collaborators |
@@ -144,15 +152,24 @@
 
 # QRCheckInApp
 
+### EventQRActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Displays the an image of the QR Code for the selected event | Organizer |
+| Displays a button for sharing QR Code | QRCode |
+| Gives organizer the option to copy QRCode info or share to popular social media apps | QRController |
+
+
+### QRCheckInAppActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+
 ### QRcode
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | The image passkey that the attendee holds to enter the event | Attendee |
 | Interacts with the Zebra crossing or Google QRcode scanning libraries | Organizer |
 
-### QRCheckInAppActivity
-| Responsibilities | Collaborators |
--------------------------------------------------------|--------------------|
 
 ### QRCodeDB
 | Responsibilities | Collaborators |
@@ -165,7 +182,6 @@
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Connects to FireStore Database | QRCodeDB |
-
 
 
 # Map
