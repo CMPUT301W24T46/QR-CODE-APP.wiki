@@ -65,6 +65,31 @@
 
 # Event
 
+### EventActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Displays a button for viewing a list of attendees for event. Redirects to AttendeeListActivity | Event |
+| Displays a button for viewing QRCode. Redirects to QRCodeInfoActivity| QRCode | EventController |
+| Displays a button for updating event details. Redirects to UpdateEventActivity | AttendeeListActivity |
+| Displays a button for viewing locations of attendee check-ins. Redirects to EventLocationActivity | QRCodeInfoActivity |
+| | UpdateEventActivity |
+| | EventLocationActivity |
+
+### EventListActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Displays a list of all existing events with name and date| Event |
+| Allows organizer to view the details of each individual event | EventActivity |
+| Redirects organizer to EventActivity once an event is selected | EventController |
+
+
+### CreateEventActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Takes input from organizer to create event with name and date| Event |
+| Gives organizer the option to add an image for an existing QR Code | Organizer |
+| Send event information to EventController on click on confirm button | EventController |
+
 ### Event
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
@@ -73,9 +98,6 @@
 | Maintains list of attendees who has checked-in | Administrator |
 |  | Attendee |
 
-### EventActivity 
-| Responsibilities | Collaborators |
--------------------------------------------------------|--------------------|
 
 ### EventDB
 | Responsibilities | Collaborators |
