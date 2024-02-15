@@ -21,6 +21,10 @@
 ### AttendeeActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
+| Provide a button for joining the event | BrowseEventActivity |
+| Provide a button for viewing notifications | UserNotificationActivity |
+| Navigate to the respective activities on button clicks | EventActivity |
+| Provide a switch to activate or deactivate geolocation|  |
 
 ### AttendeeListActivity
 | Responsibilities | Collaborators |
