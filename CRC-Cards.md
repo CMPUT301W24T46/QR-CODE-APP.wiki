@@ -8,6 +8,7 @@
 | Provide a button for viewing notifications | UserNotificationActivity |
 | Navigate to the respective activities on button clicks | |
 
+
 ### Organizer
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
@@ -23,8 +24,35 @@
 -------------------------------------------------------|--------------------|
 | Provide a button for joining the event | BrowseEventActivity |
 | Provide a button for viewing notifications | UserNotificationActivity |
-| Navigate to the respective activities on button clicks | EventinfoActivity |
+| Provides a button for scanning QRCode | QRCheckInActivity |
+| Navigate to the respective activities on button clicks | |
 | Provide a switch to activate or deactivate geolocation|  |
+
+### AttendeeAccountActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Provides a button for customizing profile | CustomizeProfileActivity |
+| Provides a button for configuring privacy settings | ConfigureSettingActivity | 
+| Navigate to the respective activities on button clicks | |
+
+### CustomizeProfileActivity 
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Provides an input field for editing name | UserController |
+| Provides an input field for editing phone number | Attendee |
+| Provides an input field for editing description | |
+| Provides a button for uploading profile image  | |
+| Provides a button for deleting profile image | |
+| Provides a button for saving changes | |
+
+### ConfigureSettingActivity 
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Provides a toggle to enable or disable notifications | UserController |
+| Provides a toggle to enable or disable geolocation | Attendee |
+| Provides a toggle to enable or disable for publicly display user details | |
+| Provides a button to delete account | |
+
 
 ### AttendeeListActivity
 | Responsibilities | Collaborators |
@@ -58,11 +86,32 @@
 
 # User
 
+### UserLoginActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Provides an input field for username | UserController |
+| Provides an input field for password | Organizer |
+| Provides a login button that validates user credentials| Administrator |
+| Provides a link that redirects to UserSignUpActivity | |
+| Displays error message on invalid login attempts | |
+
+### UserSignUpActivity
+| Provides an input field for full name of user | UserController |
+| Provides an input field for username | Organizer |
+| Provides an input field for password | Administrator |
+| Provides a button that validates new credentials | |
+| Displays error message on invalid username or password | |
+
 ### UserNofiticationsActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Displays notifications with category, message,  date, and associated images | UserDB |
 | Allows organizers to view and manage sent notifications | |
+
+### UserController
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| | |
 
 ### UserDB
 | Responsibilities | Collaborators |
@@ -122,6 +171,10 @@
 | Allows organizer to upload image for the event poster | Event |
 | Redirects organizer to EventInfoActivity on click of confirm button | EventController |
 
+### EventController
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| | UserController |
 
 ### Event
 | Responsibilities | Collaborators |
@@ -160,15 +213,19 @@
 | Allows sharing on social media platforms | |
 
 
-### QRCheckInAppActivity
+### QRCheckInActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
+| Provides a scanner for user to scan the QRCode | QRController |
+| Redirects user to EventActivity on successful scans | QRCode |
+| Displays an error message on failed scans | |
+
 
 ### QRController
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Interacts with the Zebra crossing or Google QRcode scanning libraries | QRCodeDB |
-| Generate QR codes for new events | |
+| Generate QR codes for new events  EventController| |
 | Validate attendee check-ins | |
 
 ### QRCode
