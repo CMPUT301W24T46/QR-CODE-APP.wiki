@@ -83,7 +83,7 @@
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Lists profiles of organizers and attendees | UserController |
-| Displays name and profile image of each user | ModifyProfileActivity |
+| Displays name and profile image of each user | AttendeeProfileActivity |
 | Provides a button for viewing/modifying user profile | |
 
 ### BrowseImageActivity  
@@ -92,6 +92,11 @@
 | Lists images uploaded by users | UserController |
 | Provides a button for viewing/modifying image | ModifyImageActivity |
 
+### ModifyImageActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Displays the selected image along with the user who uploaded it | UserController |
+| Provides a button for deleting the image | |
 
 ### Administrator
 | Responsibilities | Collaborators |
@@ -170,12 +175,12 @@
 | Allows organizer to view the details of each individual event | EventInfoActivity |
 | Redirects organizer to EventInfoActivity once an event is selected | EventController |
 
-### BrowseEventsActivity
+### BrowseEventActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Displays a list of all available public events in the database. Accessible to all users| Event |
 | Allows users to view the details of each event | EventActivity |
-| | EventController |
+| Displays delete button for organizers and administrators | EventController |
 
 ### CreateEventActivity
 | Responsibilities | Collaborators |
