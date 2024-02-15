@@ -1,5 +1,6 @@
 # Welcome to the QR-CODE-APP wiki!
-[Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=7590575)
+* [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=7590575)
+* [Meeting Times and Work Distribution](Meeting-Times-and-Work-Distribution)
 
 # Members
 | Name | CCID |
