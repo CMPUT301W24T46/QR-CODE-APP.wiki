@@ -4,17 +4,51 @@
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Provide a button for creating event | CreateEventActivity |
+| Provides a button for browsing organized events | OrganizedEventsActivity |
 | Provide a button for joining event | BrowseEventActivity |
 | Provide a button for viewing notifications | UserNotificationActivity |
 | Navigate to the respective activities on button clicks | |
 
-### AttendeeListActivity
+
+### CreateEventActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Takes input from organizer to create event with name, date, and description | Event |
+| Gives organizer the option to add an image for an existing QR Code | Organizer |
+| Send event information to EventController on click on confirm button | EventController |
+| Redirects organizer to EventInfoActivity to view details of event | EventInfoActivity |
+
+### OrganizedEventsActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Lists all organized events with name and date| Organizer |
+| Allows organizer to view the details of each individual event | EventInfoActivity |
+| Redirects organizer to EventInfoActivity once an event is selected | EventController |
+
+### EventInfoActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Displays a button for viewing list of attendees for event | BrowseAttendeesActivity |
+| Displays a button for viewing QRCode| QRCodeInfoActivity |
+| Displays a button for updating event details | UpdateEventActivity |
+| Displays a button for viewing locations of attendee check-ins | MapActivity |
+| Navigate to the respective activities on button clicks | Organizer |
+
+### BrowseAttendeesActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Lists all attendees who has checked in to the event | Organizer |
 | Displays name and number of check-ins for each attendee | Attendee |
 | Provides a notify attendees button to allows organizer to send notifications to all attendees | UserController |
 
+
+
+### UpdateEventActivity 
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Allows organizer to edit the name, date, and description of event | Organizer |
+| Allows organizer to upload image for the event poster | Event |
+| Redirects organizer to EventInfoActivity on click of confirm button | EventController |
 
 ### Organizer
 | Responsibilities | Collaborators |
@@ -83,7 +117,7 @@
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Lists profiles of organizers and attendees | UserController |
-| Displays name and profile image of each user | AttendeeProfileActivity |
+| Displays name and profile image of each user | CustomizeProfileActivity |
 | Provides a button for viewing/modifying user profile | |
 
 ### BrowseImageActivity  
@@ -166,21 +200,6 @@
 
 
 # Event
-### EventInfoActivity
-| Responsibilities | Collaborators |
--------------------------------------------------------|--------------------|
-| Displays a button for viewing list of attendees for event | AttendeeListActivity |
-| Displays a button for viewing QRCode| QRCodeInfoActivity |
-| Displays a button for updating event details | UpdateEventActivity |
-| Displays a button for viewing locations of attendee check-ins | MapActivity |
-| Navigate to the respective activities on button clicks | Organizer |
-
-### EventListActivity
-| Responsibilities | Collaborators |
--------------------------------------------------------|--------------------|
-| Lists all organized events with name and date| Organizer |
-| Allows organizer to view the details of each individual event | EventInfoActivity |
-| Redirects organizer to EventInfoActivity once an event is selected | EventController |
 
 ### BrowseEventActivity
 | Responsibilities | Collaborators |
@@ -189,20 +208,6 @@
 | Allows users to view the details of each event | EventActivity |
 | Displays delete button for organizers and administrators | EventController |
 
-### CreateEventActivity
-| Responsibilities | Collaborators |
--------------------------------------------------------|--------------------|
-| Takes input from organizer to create event with name, date, and description | Event |
-| Gives organizer the option to add an image for an existing QR Code | Organizer |
-| Send event information to EventController on click on confirm button | EventController |
-| Redirects organizer to EventInfoActivity to view details of event | EventInfoActivity |
-
-### UpdateEventActivity 
-| Responsibilities | Collaborators |
--------------------------------------------------------|--------------------|
-| Allows organizer to edit the name, date, and description of event | Organizer |
-| Allows organizer to upload image for the event poster | Event |
-| Redirects organizer to EventInfoActivity on click of confirm button | EventController |
 
 ### EventController
 | Responsibilities | Collaborators |
@@ -236,14 +241,6 @@
 
 
 # QRCheckInApp
-
-### EventQRActivity
-| Responsibilities | Collaborators |
--------------------------------------------------------|--------------------|
-| Displays the an image of the QR Code for the selected event | Organizer |
-| Provides a button for sharing QR Code | QRCode |
-| Allows organizer the option to copy QRCode info | QRController |
-| Allows sharing on social media platforms | |
 
 
 ### QRCheckInActivity
