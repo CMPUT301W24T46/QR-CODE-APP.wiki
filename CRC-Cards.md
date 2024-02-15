@@ -8,21 +8,21 @@
 | Provide a button for viewing notifications | UserNotificationActivity |
 | Navigate to the respective activities on button clicks | |
 
+### AttendeeListActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Lists all attendees who has checked in to the event | Organizer |
+| Displays name and number of check-ins for each attendee | Attendee |
+| Provides a notify attendees button to allows organizer to send notifications to all attendees | UserController |
+
 
 ### Organizer
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Stores name of organizer | Event |
-| Stores email of organizer | Administrator |
+| Stores email of organizer | |
 | Stores phone number of organizer | |
 | Maintains a collection of events the organizer hosts | |
-
-### OrganizerAccountActivity
-| Responsibilities | Collaborators |
--------------------------------------------------------|--------------------|
-| Provides a button for customizing profile | CustomizeProfileActivity |
-| Provides a button for configuring privacy settings | ConfigureSettingActivity | 
-| Navigate to the respective activities on button clicks | |
 
 
 # Attendee
@@ -35,12 +35,13 @@
 | Navigate to the respective activities on button clicks | |
 | Provide a switch to activate or deactivate geolocation|  |
 
-### AttendeeAccountActivity
+### AttendeeProfileActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Provides a button for customizing profile | CustomizeProfileActivity |
 | Provides a button for configuring privacy settings | ConfigureSettingActivity | 
 | Navigate to the respective activities on button clicks | |
+| Allows administrators to edit and delete profile | |
 
 ### CustomizeProfileActivity 
 | Responsibilities | Collaborators |
@@ -60,14 +61,6 @@
 | Provides a toggle to enable or disable for publicly display user details | |
 | Provides a button to delete account | |
 
-
-### AttendeeListActivity
-| Responsibilities | Collaborators |
--------------------------------------------------------|--------------------|
-| Lists all attendees who has checked in to the event | Organizer |
-| Displays name and number of check-ins for each attendee | Attendee |
-| Provides a notify attendees button to allows organizer to send notifications to all attendees | UserController |
-
 ### Attendee
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
@@ -79,6 +72,27 @@
 
 
 # Administrator
+### AdministratorAcitivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Provide a button for browsing profiles | BrowseProfileActivity |
+| Provide a button for browsing events | BrowseEventActivity |
+| Provide a button for browsing images | BrowseImageActivity |
+
+### BrowseProfileActivity  
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Lists profiles of organizers and attendees | UserController |
+| Displays name and profile image of each user | ModifyProfileActivity |
+| Provides a button for viewing/modifying user profile | |
+
+### BrowseImageActivity  
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Lists images uploaded by users | UserController |
+| Provides a button for viewing/modifying image | ModifyImageActivity |
+
+
 ### Administrator
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
@@ -87,9 +101,7 @@
 | Browse and remove profiles | |
 | Browse and remove events | |
 
-### AdministratorAcitivity
-| Responsibilities | Collaborators |
--------------------------------------------------------|--------------------|
+
 
 # User
 
@@ -103,6 +115,8 @@
 | Displays error message on invalid login attempts | |
 
 ### UserSignUpActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
 | Provides an input field for full name of user | UserController |
 | Provides an input field for username | Organizer |
 | Provides an input field for password | Administrator |
