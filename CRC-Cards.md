@@ -23,7 +23,7 @@
 -------------------------------------------------------|--------------------|
 | Provide a button for joining the event | BrowseEventActivity |
 | Provide a button for viewing notifications | UserNotificationActivity |
-| Navigate to the respective activities on button clicks | EventActivity |
+| Navigate to the respective activities on button clicks | EventinfoActivity |
 | Provide a switch to activate or deactivate geolocation|  |
 
 ### AttendeeListActivity
