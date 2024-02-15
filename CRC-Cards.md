@@ -13,9 +13,16 @@
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Stores name of organizer | Event |
-| Stores email of organizer | |
+| Stores email of organizer | Administrator |
 | Stores phone number of organizer | |
 | Maintains a collection of events the organizer hosts | |
+
+### OrganizerAccountActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Provides a button for customizing profile | CustomizeProfileActivity |
+| Provides a button for configuring privacy settings | ConfigureSettingActivity | 
+| Navigate to the respective activities on button clicks | |
 
 
 # Attendee
