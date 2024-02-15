@@ -86,17 +86,15 @@
 | Displays a button for viewing list of attendees for event | AttendeeListActivity |
 | Displays a button for viewing QRCode| QRCodeInfoActivity |
 | Displays a button for updating event details | UpdateEventActivity |
-| Displays a button for viewing locations of attendee check-ins | EventLocationActivity |
+| Displays a button for viewing locations of attendee check-ins | MapActivity |
 | Navigate to the respective activities on button clicks | |
-
 
 ### EventListActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-| Displays a list of all existing events with name and date| Event |
+| Lists all existing events with name and date| Event |
 | Allows organizer to view the details of each individual event | EventActivity |
 | Redirects organizer to EventActivity once an event is selected | EventController |
-
 
 ### BrowseEventActivity
 | Responsibilities | Collaborators |
