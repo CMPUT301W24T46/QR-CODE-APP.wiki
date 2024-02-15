@@ -87,16 +87,16 @@
 | Displays a button for viewing QRCode| QRCodeInfoActivity |
 | Displays a button for updating event details | UpdateEventActivity |
 | Displays a button for viewing locations of attendee check-ins | MapActivity |
-| Navigate to the respective activities on button clicks | |
+| Navigate to the respective activities on button clicks | Organizer |
 
 ### EventListActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-| Lists all existing events with name and date| Event |
-| Allows organizer to view the details of each individual event | EventActivity |
-| Redirects organizer to EventActivity once an event is selected | EventController |
+| Lists all organized events with name and date| Organizer |
+| Allows organizer to view the details of each individual event | EventInfoActivity |
+| Redirects organizer to EventInfoActivity once an event is selected | EventController |
 
-### BrowseEventActivity
+### BrowseEventsActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Displays a list of all available public events in the database. Accessible to all users| Event |
