@@ -1,6 +1,6 @@
 ## Meeting Times
 | Meeting Date | Length of Meeting | Meeting Topic |
-|-----------------|-----------------|
+|-----------------|-----------------|-----------------|
 | 02/07/2024   |  1 hour  | Distribution of Work and Project Design |
 | 02/10/2024   |  45 mins | Review of Figma Design |
 | 02/11/2024   |  1 hour  | Review of CRC Cards |
