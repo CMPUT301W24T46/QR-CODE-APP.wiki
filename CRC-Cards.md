@@ -194,16 +194,22 @@
 
 # Map
 
-### Map
-| Responsibilities | Collaborators |
--------------------------------------------------------|--------------------|
-| Display a map with geolocations of attendee check-ins | Organizer |
-| Converts geolocation data into markers on the map| Attendee |
-| Verify presence of attendees using geolocation | Event |
-| Integrate with external mapping and geolocation APIs or services | QRCheckInApp |
-
 ### MapActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
+| Display a map with geolocations of attendee check-ins | UserController |
+| Places a visual marker for each attendee | EventController |
+| Provides buttons for zoom in and out of the map | Organizer |
+| Updates markers in real-time as new check-ins occur | |
+
+### Map
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Converts geolocation data into markers on the map| Attendee |
+| Verify presence of attendees using geolocation | Event |
+| Integrate with external mapping and geolocation APIs or services | QRCheckInApp |
+| | Organizer |
+
+
 
 ### MapController
