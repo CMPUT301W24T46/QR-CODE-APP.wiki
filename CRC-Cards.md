@@ -155,7 +155,14 @@
 -------------------------------------------------------|--------------------|
 | Connects to FireStore Database | UserDB |
 
-
+### UserAccountActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Provide a button for customizing profile | CreateEventActivity |
+| Provide a button for customizing settings | BrowseEventActivity |
+| Provide a button for viewing events | UserNotificationActivity |
+| Provide a button for viewing homepage | |
+| Provide a switch for geolocation | |
 
 
 # Event
