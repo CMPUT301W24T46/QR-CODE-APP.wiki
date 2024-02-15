@@ -29,7 +29,7 @@
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Displays a button for viewing list of attendees for event | BrowseAttendeesActivity |
-| Displays a button for viewing QRCode| QRCodeInfoActivity |
+| Displays a button for viewing QRCode| EventQRActivity |
 | Displays a button for updating event details | UpdateEventActivity |
 | Displays a button for viewing locations of attendee check-ins | MapActivity |
 | Navigate to the respective activities on button clicks | Organizer |
@@ -41,7 +41,13 @@
 | Displays name and number of check-ins for each attendee | Attendee |
 | Provides a notify attendees button to allows organizer to send notifications to all attendees | UserController |
 
-
+### EventQRActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Displays the an image of the QR Code for the selected event | Organizer |
+| Provides a button for sharing QR Code | QRCode |
+| Allows organizer the option to copy QRCode info | QRController |
+| Allows sharing on social media platforms | |
 
 ### UpdateEventActivity 
 | Responsibilities | Collaborators |
