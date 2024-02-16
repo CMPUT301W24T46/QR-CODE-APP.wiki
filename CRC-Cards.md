@@ -22,7 +22,8 @@
 -------------------------------------------------------|--------------------|
 | Lists all organized events with name and date| Organizer |
 | Allows organizer to view the details of each individual event | EventInfoActivity |
-| Redirects organizer to EventInfoActivity once an event is selected | EventController |
+| Provides a search bar to filter through events | EventController |
+| Redirects organizer to EventInfoActivity once an event is selected | |
 
 ### EventInfoActivity
 | Responsibilities | Collaborators |
@@ -73,6 +74,7 @@
 
 
 # Attendee
+
 ### AttendeeActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
@@ -126,6 +128,7 @@
 
 
 # Administrator
+
 ### AdministratorAcitivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
@@ -159,7 +162,6 @@
 | Browse and remove images | User |
 | Browse and remove profiles | |
 | Browse and remove events | |
-
 
 
 # User
@@ -206,8 +208,6 @@
 | Get events the user participates in | |
 | Get events an organizer hosts | |
 
-
-
 ### UserDB
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
@@ -217,7 +217,6 @@
 | Allow Organizers to view the database | UserDBConnector |
 | Manages profile picture uploads and deterministically generated profile images | |
 | Manages notification messages for each user | |
-
 
 ### UserDBConnector
 | Responsibilities | Collaborators |
@@ -241,8 +240,8 @@
 -------------------------------------------------------|--------------------|
 | Displays a list of all available public events in the database. Accessible to all users| Event |
 | Allows users to view the details of each event | EventActivity |
-| Displays delete button for organizers and administrators | EventController |
-
+| Provides a search bar to filter through events | EventController |
+| Displays delete button for organizers and administrators | |
 
 ### EventController
 | Responsibilities | Collaborators |
@@ -267,7 +266,6 @@
 | Associates with the organizer of event | |
 | Maintains list of attendees who has checked-in | |
 
-
 ### EventDB
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
@@ -276,15 +274,13 @@
 | Update events | |
 | Delete events | |
 
-
 ### EventDBConnector
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Connects to FireStore Database | EventDB |
 
 
-# QRCheckInApp
-
+# QRCode
 
 ### QRController
 | Responsibilities | Collaborators |
@@ -298,7 +294,6 @@
 | Get events associated with QRCode | |
 | Sends QRCode to EventController for event creation |
 
-
 ### QRCode
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
@@ -306,19 +301,16 @@
 | Stores an image of the QRCode | Organizer |
 | Keeps track of the events associated with the QRCode | |
 
-
 ### QRCodeDB
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Keeps track of used and unused QRCode | Organizer |
 | Create/Modify/Delete QRCodes |  |
 
-
 ### QRCodeDBConnector
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Connects to FireStore Database | QRCodeDB |
-
 
 
 # Map 
@@ -340,3 +332,9 @@
 | Verify presence of attendees using geolocation | Organizer |
 | | Attendee |
 
+
+# Image
+
+### ImageDB ?
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
