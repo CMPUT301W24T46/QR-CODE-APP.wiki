@@ -326,8 +326,11 @@
 ### MapController
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
+| Gets list of attendees from EventDB | EventDB |
 | Gets geolocation data from UserDB | UserDB |
-| Converts geolocation of attendee check-in into visual markers | EventDB |
+| Notifies UserDB to update geolocation data on check-ins | | 
+| Automatically determines location of attendee on check-ins | |
+| Converts geolocation of attendee check-ins into visual markers | |
 | Integrates with external mapping and geolocation APIs or services | |
 | Generates a map based on attendee check-in locations for display | |
 
