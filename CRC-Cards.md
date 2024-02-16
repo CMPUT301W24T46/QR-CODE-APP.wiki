@@ -201,6 +201,14 @@
 | Allows organizers to view and manage sent notifications | Organizer |
 | | Attendee |
 
+### UserEventInfoActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Displays event Name | Administrator |
+| Displays event description | Organizer |
+| Displays event image | Attendee |
+|  | BrowseEventActivity |
+
 ### UserController
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
