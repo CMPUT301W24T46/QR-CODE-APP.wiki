@@ -5,10 +5,9 @@
 -------------------------------------------------------|--------------------|
 | Provide a button for creating event | CreateEventActivity |
 | Provides a button for browsing organized events | OrganizedEventsActivity |
-| Provide a button for joining event | BrowseEventActivity |
+| Provide a button for joining event | BrowseEventsActivity |
 | Provide a button for viewing notifications | UserNotificationActivity |
 | Navigate to the respective activities on button clicks | |
-
 
 ### CreateEventActivity
 | Responsibilities | Collaborators |
@@ -56,6 +55,14 @@
 | Allows organizer to upload image for the event poster | Event |
 | Redirects organizer to EventInfoActivity on click of confirm button | EventController |
 
+### EventMapActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Display a map with geolocations of attendee check-ins | UserController |
+| Places a visual marker for each attendee | MapController |
+| Provides buttons for zoom in and out of the map | Organizer |
+| Updates markers in real-time as new check-ins occur | Map |
+
 ### Organizer
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
@@ -74,6 +81,13 @@
 | Provides a button for scanning QRCode | QRCheckInActivity |
 | Navigate to the respective activities on button clicks | |
 | Provide a switch to activate or deactivate geolocation|  |
+
+### QRCheckInActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Provides a scanner for user to scan the QRCode | QRController |
+| Redirects user to EventActivity on successful scans | QRCode |
+| Displays an error message on failed scans | |
 
 ### AttendeeProfileActivity
 | Responsibilities | Collaborators |
@@ -172,12 +186,27 @@
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Displays notifications with category, message,  date, and associated images | UserDB |
-| Allows organizers to view and manage sent notifications | |
+| Allows organizers to view and manage sent notifications | Organizer |
+| | Attendee |
 
 ### UserController
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-| | |
+| Authenticates user login credentials | UserDB |
+| Authenticates user sign up credentials | |
+| Authorize certain actions based on user role | |
+| Automatically assign role to a user on account creations | |
+| Notify UserDB to create a new user | |
+| Notify UserDB to update details of a user | |
+| Notify UserDB to update preferences of a user | |
+| Notify UserDB to update events the user hosts or participates in | |
+| Notify UserDB to delete a user | | 
+| Get name and profile image of a user | |
+| Get notifications sent to and received by user for display | |
+| Get events the user participates in | |
+| Get events an organizer hosts | |
+
+
 
 ### UserDB
 | Responsibilities | Collaborators |
@@ -218,7 +247,15 @@
 ### EventController
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-| | UserController |
+| Notify EventDB to create a new event | EventDB |
+| Notify EventDB to update details of an existing event | UserController |
+| Notify EventDB to update attendee list | |
+| Notify EventDB to update its QRCode | |
+| Notify EventDB to delete an event | |
+| Gets a list of active events from EventDB for browsing | |
+| Gets a list of attendees that has checked in to the event | |
+| Gets the associated QRCode of an event | |
+| Tells UserController to update its events list | |
 
 ### Event
 | Responsibilities | Collaborators |
@@ -249,20 +286,18 @@
 # QRCheckInApp
 
 
-### QRCheckInActivity
-| Responsibilities | Collaborators |
--------------------------------------------------------|--------------------|
-| Provides a scanner for user to scan the QRCode | QRController |
-| Redirects user to EventActivity on successful scans | QRCode |
-| Displays an error message on failed scans | |
-
-
 ### QRController
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-| Interacts with the Zebra crossing or Google QRcode scanning libraries | QRCodeDB |
-| Generate QR codes for new events  EventController| |
-| Validate attendee check-ins | |
+| Notify QRCodeDB to create a QRCode | QRCodeDB |
+| Notify QRCodeDB to update a QRCode | EventController |
+| Notify QRCodeDB to delete a QRCode | |
+| Interacts with the QRCode scanning libraries | |
+| Generate QR codes for new events | |
+| Validate QR codes scanned by attendees|  |
+| Get events associated with QRCode | |
+| Sends QRCode to EventController for event creation |
+
 
 ### QRCode
 | Responsibilities | Collaborators |
@@ -285,24 +320,20 @@
 | Connects to FireStore Database | QRCodeDB |
 
 
-# Map
 
-### MapActivity
+# Map 
+
+### MapController
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-| Display a map with geolocations of attendee check-ins | UserController |
-| Places a visual marker for each attendee | EventController |
-| Provides buttons for zoom in and out of the map | Organizer |
-| Updates markers in real-time as new check-ins occur | |
+| Gets geolocation data from UserDB | UserDB |
+| Converts geolocation of attendee check-in into visual markers | EventDB |
+| Integrates with external mapping and geolocation APIs or services | |
+| Generates a map based on attendee check-in locations for display | |
 
 ### Map
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
-| Converts geolocation data into markers on the map| Attendee |
-| Verify presence of attendees using geolocation | Event |
-| Integrate with external mapping and geolocation APIs or services | QRCheckInApp |
-| | Organizer |
+| Verify presence of attendees using geolocation | Organizer |
+| | Attendee |
 
-
-
-### MapController
