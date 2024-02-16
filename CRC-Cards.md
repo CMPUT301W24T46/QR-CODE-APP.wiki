@@ -174,6 +174,7 @@
 | Provides a button to select role as Administrator | Administrator |
 |  | Attendee |
 |  | UserSignUpActivity |
+|  | QRCheckInActivity |
 
 ### UserLoginActivity
 | Responsibilities | Collaborators |
