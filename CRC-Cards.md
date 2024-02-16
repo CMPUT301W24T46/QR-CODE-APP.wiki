@@ -349,10 +349,3 @@
 -------------------------------------------------------|--------------------|
 | Verify presence of attendees using geolocation | Organizer |
 | | Attendee |
-
-
-# Image
-
-### ImageDB ?
-| Responsibilities | Collaborators |
--------------------------------------------------------|--------------------|
