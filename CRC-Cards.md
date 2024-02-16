@@ -245,7 +245,7 @@
 
 # Event
 
-### EventInfoActivity
+### EventActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Displays event Name | Administrator |
