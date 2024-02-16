@@ -166,6 +166,15 @@
 
 # User
 
+### UserStartPageActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Provides a button to select role as Organizer | UserLoginActivity |
+| Provides a button to select role as Attendee | Organizer |
+| Provides a button to select role as Administrator | Administrator |
+|  | Attendee |
+|  | UserSignUpActivity |
+
 ### UserLoginActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
