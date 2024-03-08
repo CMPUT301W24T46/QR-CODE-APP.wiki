@@ -14,3 +14,10 @@
 | Rongcan Chen    | Figma Mock-Up Design , User Stories , CRC Cards  |
 | Tony Hu    | Figma Mock-Up Design  , User Stories  , Product Backlog |
 | David Wang    | Figma Mock-Up Design  , User Stories  , Product Backlog |
+
+## Sprint Planning
+| Dates | User Stories to be Worked on |
+|-----------------|-----------------|
+| Feb 23, 2024 - Feb 26, 2024   | Attendee User Stories   |
+| Feb 27, 2024 - Feb 29, 2024    | Organizer User Stories |
+| March 1, 2024 - March 8, 2024  | Admin User Stories  |
