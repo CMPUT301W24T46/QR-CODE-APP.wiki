@@ -25,6 +25,14 @@
 | Provides a search bar to filter through events | EventController |
 | Redirects organizer to EventInfoActivity once an event is selected | |
 
+### CreateEventFragment
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Pop up create event window | OrganizedEventsActivity |
+|  |  |
+|  |  |
+| | |
+
 ### EventInfoActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
