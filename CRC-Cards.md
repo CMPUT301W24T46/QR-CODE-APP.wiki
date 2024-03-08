@@ -9,7 +9,7 @@
 | Provide a button for viewing notifications | UserNotificationActivity |
 | Navigate to the respective activities on button clicks | |
 
-### CreateEventActivity
+### CreateEventFragment
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Have pop up window| |
@@ -26,7 +26,7 @@
 | Provides a search bar to filter through events | EventController |
 | Redirects organizer to EventInfoActivity once an event is selected | CreateEventFragment |
 
-### EventInfoActivity
+### EventInfoFragment
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Displays a button for viewing list of attendees for event | BrowseAttendeesActivity |
@@ -42,7 +42,7 @@
 | Displays name and number of check-ins for each attendee | Attendee |
 | Provides a notify attendees button to allows organizer to send notifications to all attendees | UserController |
 
-### EventQRActivity
+### EventQRFragment
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Displays the an image of the QR Code for the selected event | Organizer |
@@ -50,7 +50,7 @@
 | Allows organizer the option to copy QRCode info | QRController |
 | Allows sharing on social media platforms | |
 
-### UpdateEventActivity 
+### UpdateEventFragment
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Allows organizer to edit the name, date, and description of event | Organizer |
@@ -92,7 +92,7 @@
 | Redirects user to EventActivity on successful scans | QRCode |
 | Displays an error message on failed scans | |
 
-### AttendeeProfileActivity
+### AttendeeAccountFragment
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Provides a button for customizing profile | CustomizeProfileActivity |
@@ -100,7 +100,7 @@
 | Navigate to the respective activities on button clicks | |
 | Allows administrators to edit and delete profile | |
 
-### CustomizeProfileActivity 
+### CustomizeProfileActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Provides an input field for editing name | UserController |
@@ -110,7 +110,7 @@
 | Provides a button for deleting profile image | |
 | Provides a button for saving changes | |
 
-### ConfigureSettingActivity 
+### ConfigureSettingActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Provides a toggle to enable or disable notifications | UserController |
@@ -148,13 +148,33 @@
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Lists images uploaded by users | UserController |
-| Provides a button for viewing/modifying image | ModifyImageActivity |
+| Provides a button for viewing/modifying image | DeleteImageActivity |
 
-### ModifyImageActivity
+
+### BrowseEventActivity  
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Lists events created by organizers | UserController |
+| Provides a button for viewing/modifying evebt | ModifyEventActivity |
+
+
+### DeleteImageActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Displays the selected image along with the user who uploaded it | UserController |
 | Provides a button for deleting the image | |
+
+### DeleteProfileActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Displays the selected user details | UserController |
+| Provides a button for deleting the user | |
+
+### DeleteEventActivity
+| Responsibilities | Collaborators |
+-------------------------------------------------------|--------------------|
+| Displays the selected event details | UserController |
+| Provides a button for deleting the event | |
 
 ### Administrator
 | Responsibilities | Collaborators |
@@ -254,7 +274,7 @@
 | Displays event image | Attendee |
 |  | BrowseEventActivity |
 
-### BrowseEventActivity
+### BrowseEventFragment
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Displays a list of all available public events in the database. Accessible to all users| Event |
