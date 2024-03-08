@@ -18,6 +18,6 @@
 ## Sprint Planning
 | Dates | User Stories to be Worked on | Name |
 |-----------------|-----------------|-----------------|
-| Feb 23, 2024 - Feb 26, 2024   | Attendee User Stories   | Yenosibina Makanjuola ,  Rongcan Chen|
-| Feb 27, 2024 - Feb 29, 2024    | Organizer User Stories | David Wang ,  Tony Hu |
-| March 1, 2024 - March 8, 2024  | Admin User Stories  |Jerry Yu  |
+| Feb 23, 2024 - Feb 26, 2024   | Attendee User Stories and Test Cases | Yenosibina Makanjuola ,  Rongcan Chen|
+| Feb 27, 2024 - Feb 29, 2024    | Organizer User Stories and Test Cases| David Wang ,  Tony Hu |
+| March 1, 2024 - March 8, 2024  | Admin User Stories and Test Cases  |Jerry Yu  |
