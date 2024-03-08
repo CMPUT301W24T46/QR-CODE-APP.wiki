@@ -25,6 +25,6 @@
 * [UML Diagram](UML-Diagram)
 * [Unit Tests](https://github.com/CMPUT301W24T46/QR-CODE-APP/tree/main/EventApp/app/src/test/java/com/example/eventapp)
 * [Intent Tests](https://github.com/CMPUT301W24T46/QR-CODE-APP/tree/main/EventApp/app/src/androidTest/java/com/example/eventapp)
-* [JavaDoc](JavaDoc)
+* [JavaDoc](https://github.com/CMPUT301W24T46/QR-CODE-APP/tree/main/EventApp/app/JavadocProjectQRcode)
 * [User Interface Mockups and Storyboard](User-Interface-Mockups)
 * [CRC Cards](CRC-Cards)
