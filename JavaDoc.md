@@ -1,1 +1,1 @@
-file:///C:/Users/rchen/Downloads/CMPUT301/JavadocProjectQRcode/allclasses-index.html
+file:///C:/Users/rchen/Downloads/CMPUT301/JavadocProjectQRcode/allclasses-index.html 
