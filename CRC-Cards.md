@@ -12,6 +12,7 @@
 ### CreateEventActivity
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
+| Have pop up window| |
 | Takes input from organizer to create event with name, date, and description | Event |
 | Gives organizer the option to add an image for an existing QR Code | Organizer |
 | Send event information to EventController on click on confirm button | EventController |
@@ -24,11 +25,6 @@
 | Allows organizer to view the details of each individual event | EventInfoActivity |
 | Provides a search bar to filter through events | EventController |
 | Redirects organizer to EventInfoActivity once an event is selected | CreateEventFragment |
-
-### CreateEventFragment
-| Responsibilities | Collaborators |
--------------------------------------------------------|--------------------|
-| Pop up create event window | OrganizedEventsActivity |
 
 ### EventInfoActivity
 | Responsibilities | Collaborators |
