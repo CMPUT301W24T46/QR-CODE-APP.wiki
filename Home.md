@@ -21,6 +21,6 @@
 ### Part 3 Deliverables
 * [Addressing Feedback]()
 * [Product Backlog](https://github.com/orgs/CMPUT301W24T46/projects/1)
-* [Storyboard](User-Interface-Mockups)
-* [CRC Cards](CRC-Cards)
 * [UML Diagram](UML-Diagram)
+* [User Interface Mockups and Storyboard](User-Interface-Mockups)
+* [CRC Cards](CRC-Cards)
