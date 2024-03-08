@@ -19,8 +19,11 @@
 * [User Interface Mockups](User-Interface-Mockups)
 
 ### Part 3 Deliverables
-* [Addressing Feedback](Addressing-Feedback)
+* [Addressing Feedback](https://github.com/CMPUT301W24T46/QR-CODE-APP/labels/part-2-feedback)
 * [Product Backlog](https://github.com/orgs/CMPUT301W24T46/projects/1)
 * [UML Diagram](UML-Diagram)
+* [Unit Tests](https://github.com/CMPUT301W24T46/QR-CODE-APP/tree/main/EventApp/app/src/test/java/com/example/eventapp)
+* [Intent Tests](https://github.com/CMPUT301W24T46/QR-CODE-APP/tree/main/EventApp/app/src/androidTest/java/com/example/eventapp)
+* [JavaDoc](JavaDoc)
 * [User Interface Mockups and Storyboard](User-Interface-Mockups)
 * [CRC Cards](CRC-Cards)
