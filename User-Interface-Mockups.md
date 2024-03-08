@@ -4,7 +4,6 @@
 
 ## Story Board Use Case Flows
 
-<img width="945" alt="image" src="https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/122304485/2116ee65-f79e-4f30-a984-33beb9a14145">
-<img width="939" alt="image" src="https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/122304485/6955073d-8ddd-4a26-b796-6ff0dbe71eec">
-<img width="787" alt="image" src="https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/122304485/16535c6d-09eb-4470-a6cf-158c696f9ff6">
-
+![Attendee](<img width="945" alt="image" src="https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/122304485/2116ee65-f79e-4f30-a984-33beb9a14145">)
+![Organizer](<img width="939" alt="image" src="https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/122304485/6955073d-8ddd-4a26-b796-6ff0dbe71eec">)
+![Admain](<img width="787" alt="image" src="https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/122304485/16535c6d-09eb-4470-a6cf-158c696f9ff6">)
