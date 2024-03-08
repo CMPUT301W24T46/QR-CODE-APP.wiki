@@ -16,4 +16,11 @@
 ### Part 2 Deliverables
 * [Product Backlog](Product-Backlog)
 * [CRC Cards](CRC-Cards)
-* [User Interface Mockups](https://github.com/CMPUT301W24T46/QR-CODE-APP/wiki/User-Interface-Mockups)
+* [User Interface Mockups](User-Interface-Mockups)
+
+### Part 3 Deliverables
+* [Addressing Feedback]()
+* [Product Backlog](https://github.com/orgs/CMPUT301W24T46/projects/1)
+* [Storyboard](User-Interface-Mockups)
+* [CRC Cards](CRC-Cards)
+* [UML Diagram](UML-Diagram)
