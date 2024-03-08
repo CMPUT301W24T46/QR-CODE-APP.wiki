@@ -23,15 +23,12 @@
 | Lists all organized events with name and date| Organizer |
 | Allows organizer to view the details of each individual event | EventInfoActivity |
 | Provides a search bar to filter through events | EventController |
-| Redirects organizer to EventInfoActivity once an event is selected | |
+| Redirects organizer to EventInfoActivity once an event is selected | CreateEventFragment |
 
 ### CreateEventFragment
 | Responsibilities | Collaborators |
 -------------------------------------------------------|--------------------|
 | Pop up create event window | OrganizedEventsActivity |
-|  |  |
-|  |  |
-| | |
 
 ### EventInfoActivity
 | Responsibilities | Collaborators |
