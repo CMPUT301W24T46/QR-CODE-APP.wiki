@@ -6,6 +6,14 @@
 | 02/11/2024   |  1 hour  | Review of CRC Cards |
 | 02/15/2024   |  30 mins  | Final Review of Project |
 | 02/26/2024   |  30 mins  | Work Distribution for part 3  |
+| 02/28/2024   |  1 hour  | Discuss about each member's work progress and re-distribute workload among group members  |
+| 03/01/2024   |  10 mins  | Discuss work progress  |
+| 03/04/2024   |  30 mins  | Discuss what to update on github  |
+| 03/06/2024   |  2 hour  | analyze the code issues  |
+| 03/08/2024   |  16 hour  | work on project  |
+| 03/13/2024   |  30 mins  | Work Distribution for part 4  |
+| 03/18/2024   |  30 mins  | Discuss work progress  |
+| 03/20/2024   |  30 mins  | Discuss work progress  |
 
 ## Work Distribution
 | Name | Duties |
