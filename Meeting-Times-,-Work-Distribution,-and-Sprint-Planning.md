@@ -5,6 +5,7 @@
 | 02/10/2024   |  45 mins | Review of Figma Design |
 | 02/11/2024   |  1 hour  | Review of CRC Cards |
 | 02/15/2024   |  30 mins  | Final Review of Project |
+| 02/26/2024   |  30 mins  | Work Distribution for part 3  |
 
 ## Work Distribution
 | Name | Duties |
