@@ -15,7 +15,7 @@
 | 03/18/2024   |  30 mins  | Discuss work progress  |
 | 03/20/2024   |  30 mins  | Discuss work progress  |
 
-## Work Distribution
+## Part 2 Work Distribution
 | Name | Duties |
 |-----------------|-----------------|
 | Yenosibina Makanjuola    | Figma Mock-Up Design , Product Backlog , User Stories    |
@@ -24,9 +24,32 @@
 | Tony Hu    | Figma Mock-Up Design  , User Stories  , Product Backlog |
 | David Wang    | Figma Mock-Up Design  , User Stories  , Product Backlog |
 
+## Part 3 Work Distribution
+| Name | Duties |
+|-----------------|-----------------|
+| Yenosibina Makanjuola    | Attendee Event page, Attendee Profile Image, Firebase setup, Test cases |
+| Jerry Yu     |  Administrator user stories, UML, Test cases |
+| Rongcan Chen    | Attendee Home/Account page, UML, Generate Javadoc, Test cases |
+| Tony Hu    | Organizer Home/Create Event page, UML, Test cases |
+| David Wang    | Organizer Home/Account/Create Event page, Test cases  |
+
+## Part 4 Work Distribution
+| Name | Duties |
+|-----------------|-----------------|
+| Yenosibina Makanjuola    | Attendee and Organizer Event page, Setting up the QR code, Test cases |
+| Jerry Yu     |  Administrator user stories, UML, Test cases |
+| Rongcan Chen    | Attendee and Organizer Notification page, UML, Generate Javadoc, Test cases |
+| Tony Hu    | Organizer Home/Create Event page, UML, Test cases, QR code Development |
+| David Wang    | Organizer Home/Account/Create Event page, Test cases, QR code Development  |
+
 ## Sprint Planning
 | Dates | User Stories to be Worked on | Name |
 |-----------------|-----------------|-----------------|
 | Feb 23, 2024 - Feb 26, 2024   | Attendee User Stories and Test Cases | Yenosibina Makanjuola ,  Rongcan Chen|
 | Feb 27, 2024 - Feb 29, 2024    | Organizer User Stories and Test Cases| David Wang ,  Tony Hu |
 | March 1, 2024 - March 8, 2024  | Admin User Stories and Test Cases  |Jerry Yu  |
+| March 18, 2024 - March 24, 2024  | Finishing up Attendee and Organizer Notification page |Rongcan Chen  |
+| March 18, 2024 - March 24, 2024  | Work on generating QR code and other QR code functions |David Wang  |
+| March 18, 2024 - March 24, 2024  |  |Yenosibina Makanjuola  |
+| March 18, 2024 - March 24, 2024  |  |Tony Hu  |
+| March 18, 2024 - March 24, 2024  |  |Jerry Yu |
