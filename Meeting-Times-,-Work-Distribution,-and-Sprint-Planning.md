@@ -50,8 +50,8 @@
 | Feb 23, 2024 - Feb 26, 2024   | Attendee User Stories and Test Cases | Yenosibina Makanjuola ,  Rongcan Chen|
 | Feb 27, 2024 - Feb 29, 2024    | Organizer User Stories and Test Cases| David Wang ,  Tony Hu |
 | March 1, 2024 - March 8, 2024  | Admin User Stories and Test Cases  |Jerry Yu  |
-| March 18, 2024 - March 24, 2024  | Finishing up Attendee and Organizer Notification page |Rongcan Chen  |
-| March 18, 2024 - March 24, 2024  | Work on generating QR code and other QR code functions |David Wang  |
-| March 18, 2024 - March 24, 2024  |  |Yenosibina Makanjuola  |
-| March 18, 2024 - March 24, 2024  |  |Tony Hu  |
-| March 18, 2024 - March 24, 2024  |  |Jerry Yu |
+| March 20, 2024 - March 27, 2024  | Finishing up Attendee and Organizer Notification page |Rongcan Chen  |
+| March 20, 2024 - March 27, 2024  | Work on generating QR code and other QR code functions |David Wang  |
+| March 20, 2024 - March 27, 2024  |  |Yenosibina Makanjuola  |
+| March 20, 2024 - March 27, 2024  |  |Tony Hu  |
+| March 20, 2024 - March 27, 2024  |  |Jerry Yu |
