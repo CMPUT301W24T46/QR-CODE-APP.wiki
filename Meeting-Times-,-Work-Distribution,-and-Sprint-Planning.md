@@ -54,4 +54,4 @@
 | March 20, 2024 - March 27, 2024  | Work on generating QR code and other QR code functions |David Wang  |
 | March 20, 2024 - March 27, 2024  |  |Yenosibina Makanjuola  |
 | March 20, 2024 - March 27, 2024  |  |Tony Hu  |
-| March 20, 2024 - March 27, 2024  |  |Jerry Yu |
+| March 20, 2024 - March 27, 2024  | Finished Geolocation |Jerry Yu |
