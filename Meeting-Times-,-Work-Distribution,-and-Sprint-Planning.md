@@ -62,12 +62,12 @@
 | March 20, 2024 - March 27, 2024  | Finished list of check-ins |Tony Hu  |
 | March 20, 2024 - March 27, 2024  | Finished geolocation user story | Jerry Yu |
 | March 28, 2024 - April 03, 2024  | Finish Organizer milestone and notify attendee | Rongcan Chen |
-| March 28, 2024 - April 03, 2024  |  | Tony Hu |
+| March 28, 2024 - April 03, 2024  | Create Limit of Attendees UI | Tony Hu |
 | March 28, 2024 - April 03, 2024  |  | Jerry Yu |
 | March 28, 2024 - April 03, 2024  |  | David Wang |
 | March 28, 2024 - April 03, 2024  |  | Yenosibina Makanjuola |
 | April 04, 2024 - April 08, 2024  | Update UML | Rongcan Chen |
-| April 04, 2024 - April 08, 2024  |  | Tony Hu |
+| April 04, 2024 - April 08, 2024  | Finished Limit of Attendees | Tony Hu |
 | April 04, 2024 - April 08, 2024  |  | Jerry Yu |
 | April 04, 2024 - April 08, 2024  |  | David Wang |
 | April 04, 2024 - April 08, 2024  |  | Yenosibina Makanjuola |
