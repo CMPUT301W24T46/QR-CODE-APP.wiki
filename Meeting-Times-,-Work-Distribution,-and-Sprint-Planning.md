@@ -67,7 +67,7 @@
 | March 28, 2024 - April 03, 2024  |  | David Wang |
 | March 28, 2024 - April 03, 2024  |  | Yenosibina Makanjuola |
 | April 04, 2024 - April 08, 2024  | Update UML | Rongcan Chen |
-| April 04, 2024 - April 08, 2024  | Finished Limit of Attendees | Tony Hu |
+| April 04, 2024 - April 08, 2024  | Working on Javadoc  | Tony Hu |
 | April 04, 2024 - April 08, 2024  |  | Jerry Yu |
 | April 04, 2024 - April 08, 2024  |  | David Wang |
 | April 04, 2024 - April 08, 2024  |  | Yenosibina Makanjuola |
