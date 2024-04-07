@@ -6,6 +6,5 @@
 ## Story Board Use Case Flows
 ![Start Page](https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/122304485/b9751b15-a0cc-4e86-95a1-a6d1ebfe695a)
 ![Attendee_Flow](https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/122304485/9ce0c9b9-247a-4cd4-a0e8-ab695d4d3ead)
-![Organizer_Flow](https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/122304485/bfb7ffc1-802c-4469-8c49-c8ca487b1990)
+![Organizer_Flow](https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/122304485/72ec5dc1-fdc8-41cb-bdcb-094cc7f48a8d)
 ![Admain_Flow](https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/122304485/cacc8933-350c-4ccc-9b9b-1fe8bc89460e)
-
