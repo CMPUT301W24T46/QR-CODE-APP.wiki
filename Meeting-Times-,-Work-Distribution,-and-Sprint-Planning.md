@@ -15,13 +15,13 @@
 | 03/18/2024   |  30 mins  | Discuss work progress  |
 | 03/20/2024   |  30 mins  | Discuss work progress  |
 | 03/25/2024   |  30 mins  | Discuss work progress  |
-| 03/26/2024   |  3 hours  | Discuss work progress  |
+| 03/26/2024   |  3 hours  | Discuss work progress, redistribute work among each team member  |
 | 03/27/2024   |  2 hours  | Discuss work progress, trouble shoot, Discuss whats left to do  |
 | 03/29/2024   |  30 minutes  | Distribute remaining work  |
 | 04/02/2024   |  10 minutes  | Discuss work progress  |
-| 04/03/2024   |  5 hours  | DIscuss and Work on remaining parts |
-| 04/04/2024   |  3 hours  | Discuss adding features to the app and getting started on test cases |
-| 04/06/2024   |    |  |
+| 04/03/2024   |  5 hours  | Discuss and work/finish on remaining parts of the app  |
+| 04/04/2024   |  3 hours  | Discuss adding features to the app, focusing on android notification, and getting started on test cases  |
+| 04/06/2024   |  4 hours  | Working together to complete the code development and start distribute/working on Javadoc, UML, and Test cases |
 
 ## Part 2 Work Distribution
 | Name | Duties |
