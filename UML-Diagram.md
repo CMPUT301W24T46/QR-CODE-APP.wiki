@@ -1,1 +1,1 @@
-![image](https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/113158044/a210cc61-f910-47ca-9518-2da363b52d53)
+![CMPUT301 Project UML](https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/113158044/699ef6d6-02c7-494d-8cfd-bbc89a346649)
