@@ -60,10 +60,10 @@
 | March 20, 2024 - March 27, 2024  | Working on Organizer Notification page and notify attendee function |Rongcan Chen  |
 | March 20, 2024 - March 27, 2024  | Work on generating QR code and other QR code functions |David Wang  |
 | March 20, 2024 - March 27, 2024  |  |Yenosibina Makanjuola  |
-| March 20, 2024 - March 27, 2024  | Finished list of check-ins |Tony Hu  |
+| March 20, 2024 - March 27, 2024  | US 01.02.01 As an organizer, I want to view the list of attendees who have checked in to my event. |Tony Hu  |
 | March 20, 2024 - March 27, 2024  | US 01.08.01 As an organizer, I want to see on a map where users are checking in from. | Jerry Yu |
-| March 28, 2024 - April 03, 2024  | Finish Organizer milestone and notify attendee | Rongcan Chen |
-| March 28, 2024 - April 03, 2024  | Create Limit of Attendees UI | Tony Hu |
+| March 28, 2024 - April 03, 2024  | US 01.05.01 As an organizer, I want to track real-time attendance and receive alerts for important milestones. US 02.03.01 As an attendee, I want to receive push notifications with important updates from the event organizers. | Rongcan Chen |
+| March 28, 2024 - April 03, 2024  | US 01.11.01 As an organizer, I want to OPTIONALLY limit the number of attendees that can sign up for an event. | Tony Hu |
 | March 28, 2024 - April 03, 2024  | US 01.10.01 As an organizer, I want to see who is signed up to attend my event. US 03.02.01 As a user, I want the option to enable or disable geolocation tracking for event verification.| Jerry Yu |
 | March 28, 2024 - April 03, 2024  |  | David Wang |
 | March 28, 2024 - April 03, 2024  |  | Yenosibina Makanjuola |
