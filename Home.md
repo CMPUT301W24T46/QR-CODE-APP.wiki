@@ -17,7 +17,6 @@
 * [Product Backlog](https://github.com/orgs/CMPUT301W24T46/projects/1)
 * [CRC Cards](CRC-Cards)
 * [User Interface Mockups](User-Interface-Mockups)
-* JavaDoc
 
 ### Part 3 Deliverables
 * [Addressing Feedback](https://github.com/CMPUT301W24T46/QR-CODE-APP/labels/part-2-feedback)
