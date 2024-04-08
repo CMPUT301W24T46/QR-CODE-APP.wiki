@@ -1,1 +1,5 @@
-![CMPUT301 Project UML (1)](https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/113158044/0952b97b-ac4a-4211-a611-706138a7c503)
+Legend:
+    - Model: Red
+    - View: Blue
+    - Controller: Green
+![CMPUT301 Project UML](https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/113158044/2b92d89b-01f5-4dd4-ab71-76a11f584cb5)
