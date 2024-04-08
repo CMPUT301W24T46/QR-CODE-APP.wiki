@@ -65,7 +65,7 @@
 | March 28, 2024 - April 03, 2024  | US 01.05.01 As an organizer, I want to track real-time attendance and receive alerts for important milestones. US 02.03.01 As an attendee, I want to receive push notifications with important updates from the event organizers. | Rongcan Chen |
 | March 28, 2024 - April 03, 2024  | US 01.11.01 As an organizer, I want to OPTIONALLY limit the number of attendees that can sign up for an event. | Tony Hu |
 | March 28, 2024 - April 03, 2024  | US 01.10.01 As an organizer, I want to see who is signed up to attend my event. US 03.02.01 As a user, I want the option to enable or disable geolocation tracking for event verification.| Jerry Yu |
-| March 28, 2024 - April 03, 2024  |  | David Wang |
+| March 28, 2024 - April 03, 2024  | Updated the Figma designs and the Storyboards | David Wang |
 | March 28, 2024 - April 03, 2024  | Developed the test cases for Create Event, Organizer, and Attendee | Yenosibina Makanjuola |
 | April 04, 2024 - April 08, 2024  | Update UML, enhance user interface, fix attended event list errors | Rongcan Chen |
 | April 04, 2024 - April 08, 2024  | Working on Javadoc, enhance user interface | Tony Hu |
