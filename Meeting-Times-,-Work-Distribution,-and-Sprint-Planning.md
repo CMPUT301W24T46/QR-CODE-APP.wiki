@@ -59,14 +59,14 @@
 | March 1, 2024 - March 8, 2024  | Admin User Stories and Test Cases  |Jerry Yu  |
 | March 20, 2024 - March 27, 2024  | Working on Organizer Notification page and notify attendee function |Rongcan Chen  |
 | March 20, 2024 - March 27, 2024  | Work on generating QR code and other QR code functions |David Wang  |
-| March 20, 2024 - March 27, 2024  |  |Yenosibina Makanjuola  |
+| March 20, 2024 - March 27, 2024  | Change some layout designs and organized the database |Yenosibina Makanjuola  |
 | March 20, 2024 - March 27, 2024  | US 01.02.01 As an organizer, I want to view the list of attendees who have checked in to my event. |Tony Hu  |
 | March 20, 2024 - March 27, 2024  | US 01.08.01 As an organizer, I want to see on a map where users are checking in from. | Jerry Yu |
 | March 28, 2024 - April 03, 2024  | US 01.05.01 As an organizer, I want to track real-time attendance and receive alerts for important milestones. US 02.03.01 As an attendee, I want to receive push notifications with important updates from the event organizers. | Rongcan Chen |
 | March 28, 2024 - April 03, 2024  | US 01.11.01 As an organizer, I want to OPTIONALLY limit the number of attendees that can sign up for an event. | Tony Hu |
 | March 28, 2024 - April 03, 2024  | US 01.10.01 As an organizer, I want to see who is signed up to attend my event. US 03.02.01 As a user, I want the option to enable or disable geolocation tracking for event verification.| Jerry Yu |
 | March 28, 2024 - April 03, 2024  |  | David Wang |
-| March 28, 2024 - April 03, 2024  |  | Yenosibina Makanjuola |
+| March 28, 2024 - April 03, 2024  | Developed the test cases for Create Event, Organizer, and Attendee | Yenosibina Makanjuola |
 | April 04, 2024 - April 08, 2024  | Update UML, enhance user interface, fix attended event list errors | Rongcan Chen |
 | April 04, 2024 - April 08, 2024  | Working on Javadoc, enhance user interface | Tony Hu |
 | April 04, 2024 - April 08, 2024  | US 01.06.01 As an organizer, I want to share a generator QR code image to other apps so I can email or update other documents with the QR code. enhance user interface, write test cases and fix administrator errors | Jerry Yu |
