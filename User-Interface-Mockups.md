@@ -1,5 +1,5 @@
 ## Story Board Screen Descriptions
-![Organizer_Description](https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/122304485/96bd973c-ec81-4ea9-886d-f4ceaa8b87c1)
+![Organizer_Description](https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/122304485/62026438-a2d7-4b01-8755-1c44f06f4566)
 ![Attendee_Description](https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/122304485/1216bcf6-bf95-45b0-b459-583cb31cbbdd)
 ![Admin_Description](https://github.com/CMPUT301W24T46/QR-CODE-APP/assets/122304485/31938b86-fc79-4be2-aa03-41bb8a3d1a80)
 
