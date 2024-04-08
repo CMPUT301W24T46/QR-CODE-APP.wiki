@@ -1,6 +1,6 @@
 # Welcome to the QR-CODE-APP wiki!
 * [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=7590575)
-* [Meeting Times and Work Distribution](https://github.com/CMPUT301W24T46/QR-CODE-APP/wiki/Meeting-Times-,-Work-Distribution,-and-Sprint-Planning)
+* [Meeting Times, Work Distribution, and Sprint Planning](https://github.com/CMPUT301W24T46/QR-CODE-APP/wiki/Meeting-Times-,-Work-Distribution,-and-Sprint-Planning)
 
 # Members
 | Name | CCID |
@@ -27,3 +27,13 @@
 * [JavaDoc](https://github.com/CMPUT301W24T46/QR-CODE-APP/tree/main/EventApp/app/JavadocProjectQRcode)
 * [User Interface Mockups and Storyboard](User-Interface-Mockups)
 * [CRC Cards](CRC-Cards)
+
+### Part 4 Deliverables
+* [Addressing Feedback](https://github.com/CMPUT301W24T46/QR-CODE-APP/labels/part-3-feedback)
+* [Product Backlog](https://github.com/orgs/CMPUT301W24T46/projects/1)
+* [UML Diagram](UML-Diagram)
+* [Unit Tests](https://github.com/CMPUT301W24T46/QR-CODE-APP/tree/main/EventApp/app/src/test/java/com/example/eventapp)
+* [Intent Tests](https://github.com/CMPUT301W24T46/QR-CODE-APP/tree/main/EventApp/app/src/androidTest/java/com/example/eventapp)
+* [JavaDoc]
+* [User Interface Mockups and Storyboard](User-Interface-Mockups)
+* [Sprint Planning](https://github.com/CMPUT301W24T46/QR-CODE-APP/wiki/Meeting-Times-,-Work-Distribution,-and-Sprint-Planning)
