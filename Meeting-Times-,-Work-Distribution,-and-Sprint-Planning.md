@@ -22,6 +22,7 @@
 | 04/03/2024   |  5 hours  | Discuss and work/finish on remaining parts of the app  |
 | 04/04/2024   |  3 hours  | Discuss adding features to the app, focusing on android notification, and getting started on test cases  |
 | 04/06/2024   |  4 hours  | Working together to complete the code development and start distribute/working on Javadoc, UML, and Test cases |
+| 04/08/2024   |  3 hours  | Add MVC colors to the UML, do one last final test of the application, update github, generate Javadoc and upload |
 
 ## Part 2 Work Distribution
 | Name | Duties |
