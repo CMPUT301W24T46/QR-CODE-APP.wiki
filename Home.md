@@ -29,7 +29,7 @@
 * [CRC Cards](CRC-Cards)
 
 ### Part 4 Deliverables
-* [Addressing Feedback](https://github.com/CMPUT301W24T46/QR-CODE-APP/labels/part-3-feedback)
+* [Addressing Feedback](https://github.com/CMPUT301W24T46/QR-CODE-APP/issues?q=is%3Aclosed+label%3Apart-3-feedback+)
 * [Product Backlog](https://github.com/orgs/CMPUT301W24T46/projects/1)
 * [UML Diagram](UML-Diagram)
 * [Unit Tests](https://github.com/CMPUT301W24T46/QR-CODE-APP/tree/main/EventApp/app/src/test/java/com/example/eventapp)
