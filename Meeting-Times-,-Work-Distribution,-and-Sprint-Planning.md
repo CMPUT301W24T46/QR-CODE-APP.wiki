@@ -64,13 +64,11 @@
 | March 20, 2024 - March 27, 2024  | US 01.08.01 As an organizer, I want to see on a map where users are checking in from. | Jerry Yu |
 | March 28, 2024 - April 03, 2024  | Finish Organizer milestone and notify attendee | Rongcan Chen |
 | March 28, 2024 - April 03, 2024  | Create Limit of Attendees UI | Tony Hu |
-| March 28, 2024 - April 03, 2024  | US 01.10.01 As an organizer, I want to see who is signed up to attend my event.
-US 03.02.01 As a user, I want the option to enable or disable geolocation tracking for event verification.
- | Jerry Yu |
+| March 28, 2024 - April 03, 2024  | US 01.10.01 As an organizer, I want to see who is signed up to attend my event. US 03.02.01 As a user, I want the option to enable or disable geolocation tracking for event verification.| Jerry Yu |
 | March 28, 2024 - April 03, 2024  |  | David Wang |
 | March 28, 2024 - April 03, 2024  |  | Yenosibina Makanjuola |
 | April 04, 2024 - April 08, 2024  | Update UML, enhance user interface, fix attended event list errors | Rongcan Chen |
 | April 04, 2024 - April 08, 2024  | Working on Javadoc, enhance user interface | Tony Hu |
-| April 04, 2024 - April 08, 2024  | enhance user interface, write test cases and fix administrator errors | Jerry Yu |
+| April 04, 2024 - April 08, 2024  | US 01.06.01 As an organizer, I want to share a generator QR code image to other apps so I can email or update other documents with the QR code. enhance user interface, write test cases and fix administrator errors | Jerry Yu |
 | April 04, 2024 - April 08, 2024  | enhance user interface, fix QRcode errors, improve QRcode scan UI and added reuse QRcode | David Wang |
 | April 04, 2024 - April 08, 2024  | enhance user interface, improve QRcode scan UI and added reuse QRcode | Yenosibina Makanjuola |
